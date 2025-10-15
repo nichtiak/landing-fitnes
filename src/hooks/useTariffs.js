@@ -9,9 +9,12 @@ const useTariffs = () => {
 		const fetchTariffs = async () => {
 			try {
 				setLoading(true)
-				const response = await fetch(
-					'https://t-core.fit-hub.pro/Test/GetTariffs'
-				)
+				// Используем прокси в разработке, прямой URL в продакшн
+				const apiUrl = import.meta.env.DEV
+					? '/api/Test/GetTariffs'
+					: 'https://t-core.fit-hub.pro/Test/GetTariffs'
+
+				const response = await fetch(apiUrl)
 				if (!response.ok) {
 					throw new Error(`Ошибка HTTP: ${response.status}`)
 				}
