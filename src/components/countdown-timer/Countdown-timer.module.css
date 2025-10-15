@@ -1,0 +1,51 @@
+@import '../../assets/styles/_variables.css';
+
+.timer {
+	font-family: var(--second-family);
+	font-weight: 700;
+	font-size: 40px;
+	line-height: 110%;
+	text-transform: uppercase;
+	font-variant-numeric: lining-nums;
+	gap: 8px;
+}
+
+.timer.timer_normal {
+	color: #ffbb00; /* Желтый цвет */
+}
+
+.timer.timer_warning {
+	color: #ff4e4e; /* Красный цвет */
+	animation: blink 1s infinite; /* Мигание */
+}
+
+.timer.timer_expired {
+	color: #ffffff; /* Белый цвет */
+}
+.timer svg {
+	display: inline;
+}
+
+@media (max-width: 1024px) {
+	.timer {
+		font-size: 32px;
+	}
+}
+
+@media (max-width: 374px) {
+	.timer {
+		font-size: 28px;
+	}
+}
+
+@keyframes blink {
+	0% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.2;
+	}
+	100% {
+		opacity: 1;
+	}
+}

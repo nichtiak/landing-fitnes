@@ -1,0 +1,209 @@
+@import '../../assets/styles/_variables.css';
+
+.card {
+	border: 2px solid #484d4e;
+	border-radius: 40px;
+	background: #313637;
+	position: relative;
+	height: 335px;
+	display: flex;
+	flex-direction: column;
+	padding: 70px 18px 23px 18px;
+	font-family: var(--font-family);
+	overflow: hidden;
+}
+
+.best {
+	grid-column-start: 1;
+	grid-column-end: 4;
+	/* grid-row-start: 0; */
+	height: 190px;
+	padding: 0;
+	border: 2px solid var(--yellow);
+	border-radius: 34px;
+	position: relative;
+	display: flex;
+	flex-direction: inherit;
+	gap: 40px;
+	justify-content: center;
+	align-items: center;
+}
+
+.best .mobile_wrapper {
+	display: contents;
+}
+
+.best::after {
+	content: 'хит!';
+	position: absolute;
+	right: 20px;
+	top: 10px;
+	font-weight: 500;
+	font-size: 22px;
+	line-height: 130%;
+	letter-spacing: 0.03em;
+	color: var(--yellow);
+}
+
+.best .price {
+	color: var(--yellow);
+}
+
+.period {
+	font-size: 26px;
+	text-align: center;
+}
+.best .period {
+	/* margin-top: 34px; */
+	/* margin-left: 147px; */
+	text-align: left;
+	color: #fff;
+	/* align-items: baseline; */
+	/* position: relative; */
+}
+
+.best .text {
+	margin-top: 0;
+}
+
+.best .wrapper_card {
+	min-width: 150px;
+}
+
+.wrapper_card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.prices {
+	text-align: center;
+	margin-top: 30px;
+}
+
+.best .prices {
+	text-align: center;
+	margin-top: 16px;
+}
+
+.price {
+	display: inline-block;
+	font-size: 50px;
+	line-height: 100%;
+	white-space: nowrap;
+	overflow: hidden;
+}
+
+.full_price {
+	font-size: 24px;
+	line-height: 120%;
+	color: #919191;
+	text-align: right;
+}
+
+.full_price_off {
+	transform: translateY(-76px);
+	opacity: 0;
+	transition: 500ms;
+}
+
+.text {
+	margin-top: 50px;
+	font-size: 16px;
+	line-height: 130%;
+	/* align-self: end; */
+}
+
+.sale {
+	position: absolute;
+	top: 0;
+	border-radius: 0 0 8px 8px;
+	padding: 5px 8px;
+	width: 66px;
+	height: 39px;
+	background: #fd5656;
+	font-family: var(--third-family);
+	left: 50px;
+	font-size: 22px;
+	line-height: 130%;
+}
+
+.sale__off {
+	transform: translateY(-41px);
+	transition: 500ms;
+}
+
+@media (max-width: 1155px) {
+	.card {
+		height: 131px;
+		flex-direction: row;
+		padding: 20px 30px;
+		justify-content: center;
+		gap: 50px;
+		align-items: center;
+		border-radius: 20px;
+	}
+	.price {
+		font-size: 34px;
+	}
+	.prices {
+		margin-top: 16px;
+	}
+	.full_price {
+		font-size: 16px;
+	}
+	.period {
+		font-size: 18px;
+	}
+	.sale {
+		right: 30px;
+		left: auto;
+		width: 48px;
+		height: 27px;
+		font-size: 16px;
+	}
+	.best .sale {
+		right: 62px;
+	}
+	.best::after {
+		font-size: 16px;
+	}
+
+	.best .wrapper_card {
+		min-width: 130px;
+	}
+
+	.wrapper_card {
+		align-items: flex-start;
+		min-width: 130px;
+	}
+	.mobile_wrapper {
+		max-width: 282px;
+		display: contents;
+	}
+	.text {
+		max-width: 170px;
+		margin-top: 0;
+	}
+}
+
+@media (max-width: 374px) {
+	.period {
+		font-size: 16px;
+	}
+	.price {
+		font-size: 30px;
+	}
+	.full_price {
+		font-size: 14px;
+	}
+	.sale {
+		font-size: 13px;
+	}
+	.best::after {
+		font-size: 13px;
+	}
+	.card {
+		height: 118px;
+	}
+}
