@@ -1,9 +1,0 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
-@import '../fonts/styleFont.css';
-
-:root {
-	--font-family: 'Montserrat', sans-serif;
-	--second-family: 'Raleway', sans-serif;
-	--third-family: 'Gilroy', sans-serif;
-	--yellow: #fdb056;
-}
